@@ -529,7 +529,7 @@ Make hex scale first-class and visible. The atlas already stores `hexMiles`
   line "1 hex = 6 miles (~31 sq mi)" and/or a small **scale bar** on the map.
 - Derive area from the width so it updates with the setting (a regular hex of
   width `w` across the flats ≈ `0.866 · w²` sq mi — ~31 sq mi at 6 miles).
-- Use scale for **travel context**: WAG wilderness pace is ~4 hex/day (5–6 forced
+- Use scale for **travel context**: WAG wilderness pace is ~3 hex/day (4–5 forced
   march); with a mile scale the tool can show distance/time between two hexes.
 - Consider offering common presets (1 / 5 / 6 / 24-mile hexes) and a unit choice
   (miles vs km) if worth it.
